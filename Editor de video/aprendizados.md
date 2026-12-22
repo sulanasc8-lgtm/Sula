@@ -6,3 +6,6 @@
 - 22/12/2026: conferir cada trecho para a legenda não cobrir ela, inclusive cortes de menos de 1 segundo. Motivo: a legenda tampou ela em uma cena rápida.
 - 22/12/2026: para anúncio e teaser, abrir e fechar com imagens dela em câmera lenta. Motivo: ela pediu abertura e final cinematográficos.
 - 22/12/2026: conferir o som pensando no celular (cerca de -10 LUFS, voz presente). Motivo: ela achou -12,5 ainda baixo.
+- 22/12/2026: a câmera lenta do final só entra depois que ela termina a última palavra; conferir o fim da voz no áudio antes. Motivo: a fala saiu cortada.
+- 22/12/2026: não repetir quadro parado no final. Motivo: parece que o vídeo travou.
+- 22/12/2026: todo vídeo precisa de um fechamento (desfoque suave, mensagem no centro e música saindo aos poucos). Motivo: cortar logo depois da fala pareceu que parou sem fim.
